@@ -17,7 +17,7 @@ bat = "0.27.0"
 # Inspects and modifies container images and registries.
 crane = "0.22.1"
 # Syntax-highlighting pager for Git, diff, and grep output.
-delta = "0.22.0"
+delta = "0.23.0"
 # Syntax-aware structural diff tool.
 # Keep pinned: 0.71.0 ships without Apple Darwin archives.
 difftastic = "0.70.0"
@@ -53,7 +53,7 @@ kubectl = "1.37.3"
 # Terminal UI for Git operations.
 lazygit = "0.66.3"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.118.0-nightly.0"
+"npm:lody" = "0.118.0-nightly.2"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.2"
 # Builds APK packages from declarative YAML recipes.
@@ -62,7 +62,7 @@ melange = "0.66.0"
 # nmem-cli's standalone wheel binary requires the pipx installer path.
 "pipx:nmem-cli" = { version = "0.10.125", uvx = false }
 # Cloudflare Workers and Pages command-line tool.
-"npm:wrangler" = "4.169.0"
+"npm:wrangler" = "4.169.1"
 # High-performance JavaScript and TypeScript formatter from Oxc.
 "npm:oxfmt" = "0.80.0"
 # Pi is a minimal terminal coding harness.

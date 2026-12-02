@@ -1,0 +1,6 @@
+# 自定义符号表扩展：只追加，不覆盖官方 wanxiang_symbols.yaml
+# 由 wanxiang.custom.yaml 的 punctuator/__patch 引用
+symbols:
+  symbols:
+    __include: wanxiang_symbols:/symbols/symbols
+    '/yuandian': [·, ・, •, ●]

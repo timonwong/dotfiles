@@ -16,7 +16,15 @@
       url = "github:nix-darwin/nix-darwin";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    mac-app-util.url = "github:hraban/mac-app-util";
+    mac-app-util = {
+      url = "github:hraban/mac-app-util";
+      # mac-app-util 自带 nixpkgs pin 在 nixos-26.05（sbcl 2.6.4），而 macOS 26/27 的
+      # dyld shared cache 已覆盖 SBCL 2.6.4 硬编码的 static space（0x300100000），
+      # 导致 activation 里 mac-app-util 一启动就崩。上游 2.6.6 才把地址搬到
+      # 0x7000000000；修好前统一跟随根 nixpkgs（hraban/mac-app-util#45）。
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.cl-nix-lite.inputs.nixpkgs.follows = "nixpkgs";
+    };
     nix-homebrew.url = "github:zhaofengli/nix-homebrew";
     homebrew-core = {
       url = "github:homebrew/homebrew-core";

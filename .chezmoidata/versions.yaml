@@ -7,7 +7,7 @@ versions:
   # renovate: datasource=github-releases depName=DeterminateSystems/nix
   nixVersion: v2.35.6
   # renovate: datasource=github-release-attachments depName=jdx/mise
-  miseVersion: v2026.11.15
-  miseInstallerSha256: 7ee83581d8662e5aaf1645472a50cb34dec2f835c9b8a5ed071c255995d11277
+  miseVersion: v2026.12.1
+  miseInstallerSha256: 9192294180b583c55ebcd8bb96e4f4404b6077a9686478f22b4ec2cd5e65476a
   # renovate: datasource=github-releases depName=nix-community/nix-index-database
   nixIndexDb: 2026-11-29-110327

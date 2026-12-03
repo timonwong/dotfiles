@@ -34,7 +34,7 @@ fzf = "0.75.0"
 gh = "2.106.0"
 git-lfs = "3.8.1"
 # GitLab command-line client.
-glab = "1.134.0"
+glab = "1.135.0"
 go = "1.27.4"
 # Aggregated runner for fast Go linters.
 golangci-lint = "2.15.0"

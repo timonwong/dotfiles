@@ -4,14 +4,14 @@
 [tools]
 # File encryption tool built around simple, explicit age keys.
 "aqua:FiloSottile/age" = "1.4.0"
-apko = "1.5.5"
+apko = "1.5.6"
 # Searchable shell history database and interactive history UI.
-"aqua:atuinsh/atuin" = "18.25.1"
+"aqua:atuinsh/atuin" = "18.26.0"
 bat = "0.27.0"
 # Adds bat-powered commands such as batdiff, batgrep, and batman.
 # Keep pinned: upstream tags mix dotted and compact calendar versions.
 "aqua:eth-p/bat-extras" = "2024.08.24"
-"claude-code" = "2.1.335"
+"claude-code" = "2.1.336"
 # OpenAI Codex CLI. Keep the aqua backend: the unprefixed shorthand can resolve to npm.
 "aqua:openai/codex" = "0.173.0"
 # Inspects and modifies container images and registries.
@@ -34,7 +34,7 @@ fzf = "0.75.0"
 gh = "2.106.0"
 git-lfs = "3.8.1"
 # GitLab command-line client.
-glab = "1.134.0"
+glab = "1.135.0"
 go = "1.27.4"
 # Aggregated runner for fast Go linters.
 golangci-lint = "2.15.0"
@@ -57,16 +57,16 @@ lazygit = "0.67.0"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.2"
 # Builds APK packages from declarative YAML recipes.
-melange = "0.66.0"
+melange = "0.66.1"
 "aqua:neovim/neovim" = "0.12.7"
 # nmem-cli's standalone wheel binary requires the pipx installer path.
-"pipx:nmem-cli" = { version = "0.10.127", uvx = false }
+"pipx:nmem-cli" = { version = "0.10.128", uvx = false }
 # Cloudflare Workers and Pages command-line tool.
-"npm:wrangler" = "4.170.0"
+"npm:wrangler" = "4.171.0"
 # High-performance JavaScript and TypeScript formatter from Oxc.
 "npm:oxfmt" = "0.81.0"
 # Pi is a minimal terminal coding harness.
-"npm:@earendil-works/pi-coding-agent" = "1.7.0"
+"npm:@earendil-works/pi-coding-agent" = "1.8.0"
 rclone = "1.76.0"
 rg = "16.0.0"
 # CLI proxy that reduces LLM token consumption from command output.
@@ -76,14 +76,14 @@ rtk = "v1.3.0"
 # Smart tmux session manager.
 "aqua:joshmedeski/sesh" = "2.35.0"
 # Static analyzer for shell scripts.
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # Shell parser and formatter, provided as a fallback on non-Nix hosts.
 shfmt = "3.15.0"
 starship = "1.27.0"
 # Opinionated Lua code formatter.
 stylua = "2.6.0"
 # Command-line client for interacting with Tekton Pipelines.
-"aqua:tektoncd/cli" = "0.47.0"
+"aqua:tektoncd/cli" = "0.47.1"
 # Command-line client for Tekton Pipelines as Code.
 "aqua:tektoncd/pipelines-as-code" = "0.54.1"
 # Rust implementation of the tldr command-line help client.
@@ -101,4 +101,4 @@ yq = "4.54.3"
 # Terminal workspace and multiplexer.
 zellij = "0.46.1"
 # Smarter cd command backed by a directory database.
-zoxide = "0.10.0"
+zoxide = "0.11.0"

@@ -3,17 +3,17 @@
 
 [tools]
 # File encryption tool built around simple, explicit age keys.
-"aqua:FiloSottile/age" = "1.3.2"
-apko = "1.5.3"
+"aqua:FiloSottile/age" = "1.4.0"
+apko = "1.5.5"
 # Searchable shell history database and interactive history UI.
 "aqua:atuinsh/atuin" = "18.25.1"
 bat = "0.27.0"
 # Adds bat-powered commands such as batdiff, batgrep, and batman.
 # Keep pinned: upstream tags mix dotted and compact calendar versions.
 "aqua:eth-p/bat-extras" = "2024.08.24"
-"claude-code" = "2.1.332"
+"claude-code" = "2.1.335"
 # OpenAI Codex CLI. Keep the aqua backend: the unprefixed shorthand can resolve to npm.
-"aqua:openai/codex" = "0.172.0"
+"aqua:openai/codex" = "0.173.0"
 # Inspects and modifies container images and registries.
 crane = "0.22.1"
 # Syntax-highlighting pager for Git, diff, and grep output.
@@ -34,7 +34,7 @@ fzf = "0.75.0"
 gh = "2.106.0"
 git-lfs = "3.8.1"
 # GitLab command-line client.
-glab = "1.133.0"
+glab = "1.134.0"
 go = "1.27.4"
 # Aggregated runner for fast Go linters.
 golangci-lint = "2.15.0"
@@ -51,34 +51,34 @@ just = "1.59.0"
 krew = "0.5.0"
 kubectl = "1.37.3"
 # Terminal UI for Git operations.
-lazygit = "0.66.3"
+lazygit = "0.67.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.118.0-nightly.2"
+"npm:lody" = "0.119.0-nightly.3"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.2"
 # Builds APK packages from declarative YAML recipes.
 melange = "0.66.0"
-"aqua:neovim/neovim" = "0.12.6"
+"aqua:neovim/neovim" = "0.12.7"
 # nmem-cli's standalone wheel binary requires the pipx installer path.
-"pipx:nmem-cli" = { version = "0.10.125", uvx = false }
+"pipx:nmem-cli" = { version = "0.10.127", uvx = false }
 # Cloudflare Workers and Pages command-line tool.
-"npm:wrangler" = "4.169.1"
+"npm:wrangler" = "4.170.0"
 # High-performance JavaScript and TypeScript formatter from Oxc.
-"npm:oxfmt" = "0.80.0"
+"npm:oxfmt" = "0.81.0"
 # Pi is a minimal terminal coding harness.
 "npm:@earendil-works/pi-coding-agent" = "1.7.0"
 rclone = "1.76.0"
 rg = "15.2.0"
 # CLI proxy that reduces LLM token consumption from command output.
-rtk = "v1.2.1"
+rtk = "v1.3.0"
 # Fast Lua linter.
-"aqua:Kampfkarren/selene" = "0.32.0"
+"aqua:Kampfkarren/selene" = "0.33.0"
 # Smart tmux session manager.
-"aqua:joshmedeski/sesh" = "2.34.0"
+"aqua:joshmedeski/sesh" = "2.35.0"
 # Static analyzer for shell scripts.
 shellcheck = "0.11.0"
 # Shell parser and formatter, provided as a fallback on non-Nix hosts.
-shfmt = "3.14.1"
+shfmt = "3.15.0"
 starship = "1.27.0"
 # Opinionated Lua code formatter.
 stylua = "2.6.0"

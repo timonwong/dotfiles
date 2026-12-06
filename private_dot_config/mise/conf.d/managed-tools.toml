@@ -53,7 +53,7 @@ kubectl = "1.37.3"
 # Terminal UI for Git operations.
 lazygit = "0.67.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.119.0-nightly.3"
+"npm:lody" = "0.120.0-nightly.4"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.2"
 # Builds APK packages from declarative YAML recipes.
@@ -79,7 +79,7 @@ rtk = "v1.3.0"
 shellcheck = "0.12.0"
 # Shell parser and formatter, provided as a fallback on non-Nix hosts.
 shfmt = "3.15.0"
-starship = "1.27.0"
+starship = "1.28.0"
 # Opinionated Lua code formatter.
 stylua = "2.6.0"
 # Command-line client for interacting with Tekton Pipelines.

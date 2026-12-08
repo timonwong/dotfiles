@@ -4,14 +4,14 @@
 [tools]
 # File encryption tool built around simple, explicit age keys.
 "aqua:FiloSottile/age" = "1.4.0"
-apko = "1.5.7"
+apko = "1.5.8"
 # Searchable shell history database and interactive history UI.
 "aqua:atuinsh/atuin" = "18.26.0"
 bat = "0.27.0"
 # Adds bat-powered commands such as batdiff, batgrep, and batman.
 # Keep pinned: upstream tags mix dotted and compact calendar versions.
 "aqua:eth-p/bat-extras" = "2024.08.24"
-"claude-code" = "2.1.337"
+"claude-code" = "2.1.339"
 # OpenAI Codex CLI. Keep the aqua backend: the unprefixed shorthand can resolve to npm.
 "aqua:openai/codex" = "0.174.0"
 # Inspects and modifies container images and registries.
@@ -39,7 +39,7 @@ go = "1.27.4"
 # Aggregated runner for fast Go linters.
 golangci-lint = "2.15.0"
 # Team-oriented command-line password manager.
-gopass = "1.17.5"
+gopass = "1.17.7"
 # Command-line benchmarking tool.
 hyperfine = "2.0.0"
 "github:timonwong/jiro" = "0.15.0"
@@ -53,18 +53,18 @@ kubectl = "1.37.3"
 # Terminal UI for Git operations.
 lazygit = "0.67.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.120.0-nightly.4"
+"npm:lody" = "0.120.0-nightly.7"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.2"
 # Builds APK packages from declarative YAML recipes.
-melange = "0.66.1"
+melange = "0.66.2"
 "aqua:neovim/neovim" = "0.12.7"
 # nmem-cli's standalone wheel binary requires the pipx installer path.
 "pipx:nmem-cli" = { version = "0.10.129", uvx = false }
 # Cloudflare Workers and Pages command-line tool.
-"npm:wrangler" = "4.171.0"
+"npm:wrangler" = "4.171.1"
 # High-performance JavaScript and TypeScript formatter from Oxc.
-"npm:oxfmt" = "0.81.0"
+"npm:oxfmt" = "0.82.0"
 # Pi is a minimal terminal coding harness.
 "npm:@earendil-works/pi-coding-agent" = "1.8.0"
 rclone = "1.76.0"

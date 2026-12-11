@@ -42,7 +42,7 @@ golangci-lint = "2.15.0"
 gopass = "1.17.7"
 # Command-line benchmarking tool.
 hyperfine = "2.0.0"
-"github:timonwong/jiro" = "0.15.0"
+"github:timonwong/jiro" = "0.15.1"
 "github:timonwong/skimi" = "0.3.1"
 jq = "1.8.2"
 # Command runner for project recipes.

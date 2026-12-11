@@ -93,6 +93,13 @@
       "automerge": true
     },
     {
+      "description": "Update jiro immediately instead of waiting for the mise group window",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["github:timonwong/jiro"],
+      "groupName": "jiro",
+      "schedule": ["at any time"]
+    },
+    {
       "description": "nix-index-database tags are timestamps, not semver",
       "matchDepNames": ["nix-community/nix-index-database"],
       "versioning": "regex:^(?<major>\\d{4})-(?<minor>\\d{2})-(?<patch>\\d{2})-(?<build>\\d+)$"

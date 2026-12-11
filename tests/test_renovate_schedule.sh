@@ -31,6 +31,42 @@ if concurrent != 0:
     raise SystemExit(
         f"expected prConcurrentLimit 0 to disable the open-PR cap, got {concurrent!r}"
     )
+
+rules = config.get("packageRules", [])
+group_index = next(
+    (
+        index
+        for index, rule in enumerate(rules)
+        if rule.get("groupName") == "mise managed tools non-major"
+    ),
+    None,
+)
+if group_index is None:
+    raise SystemExit("missing mise managed tools non-major group rule")
+
+jiro_index = next(
+    (
+        index
+        for index, rule in enumerate(rules)
+        if rule.get("matchManagers") == ["mise"]
+        and "github:timonwong/jiro" in rule.get("matchDepNames", [])
+    ),
+    None,
+)
+if jiro_index is None:
+    raise SystemExit("missing jiro-specific renovate rule")
+if jiro_index <= group_index:
+    raise SystemExit("jiro rule must come after the mise group rule to override it")
+
+jiro_rule = rules[jiro_index]
+if jiro_rule.get("schedule") != ["at any time"]:
+    raise SystemExit(
+        f"expected jiro schedule at any time, got {jiro_rule.get('schedule')!r}"
+    )
+if jiro_rule.get("groupName") in (None, "", "mise managed tools non-major"):
+    raise SystemExit(
+        "expected jiro to use its own group so it can bypass the group schedule"
+    )
 PY
 
 echo "test_renovate_schedule: OK"

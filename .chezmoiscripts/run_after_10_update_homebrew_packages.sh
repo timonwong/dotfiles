@@ -39,7 +39,8 @@ if ((CURRENT_TIME - LAST_UPDATE > UPDATE_INTERVAL)); then
         echo "    All packages up to date"
     else
         echo "    Upgrading outdated packages..."
-        "$brew_cmd" upgrade --greedy
+        # Homebrew's default ask mode otherwise stops unattended applies on [y/n].
+        "$brew_cmd" upgrade --greedy --no-ask
         "$brew_cmd" cleanup
     fi
 else

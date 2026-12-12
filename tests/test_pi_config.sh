@@ -55,7 +55,8 @@ existing_settings='{
 rendered_settings="$(render_settings "$existing_settings")"
 printf '%s' "$rendered_settings" | jq -e '
   .theme == "dark" and
-  (.packages | length) == 14 and
+  (.packages | length) == 13 and
+  (.packages | index("npm:pi-rtk-optimizer")) == null and
   (.packages | index("npm:pi-effort")) == null and
   (.packages | index("npm:@narumitw/pi-btw")) == null and
   (.packages | index("npm:@fradser/pi-btw")) != null and
@@ -80,7 +81,7 @@ printf '%s' "$rendered_settings" | jq -e '
 empty_settings="$(render_settings "")"
 printf '%s' "$empty_settings" | jq -e '
   (.theme == "dark") and
-  ((.packages | length) == 14) and
+  ((.packages | length) == 13) and
   (has("lastChangelogVersion") | not) and
   (has("defaultProvider") | not) and
   (has("defaultModel") | not) and
@@ -92,6 +93,11 @@ printf '%s' "$empty_settings" | jq -e '
 ' >/dev/null
 
 jq -e '."app.interrupt" == "ctrl+shift+c"' "$KEYBINDINGS_SOURCE" >/dev/null
+
+if [[ -e "$ROOT/dot_pi/agent/extensions/pi-rtk-optimizer" ]]; then
+    echo "pi-rtk-optimizer extension config must not be managed" >&2
+    exit 1
+fi
 
 if [[ -e "$ROOT/dot_pi/agent/modify_models.json" ]]; then
     echo "chezmoi must not manage ~/.pi/agent/models.json" >&2

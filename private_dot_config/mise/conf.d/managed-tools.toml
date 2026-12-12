@@ -69,8 +69,6 @@ melange = "0.66.2"
 "npm:@earendil-works/pi-coding-agent" = "1.8.0"
 rclone = "1.76.0"
 rg = "16.0.0"
-# CLI proxy that reduces LLM token consumption from command output.
-rtk = "v1.3.0"
 # Fast Lua linter.
 "aqua:Kampfkarren/selene" = "0.33.0"
 # Smart tmux session manager.

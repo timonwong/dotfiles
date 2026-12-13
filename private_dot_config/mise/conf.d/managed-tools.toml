@@ -4,16 +4,16 @@
 [tools]
 # File encryption tool built around simple, explicit age keys.
 "aqua:FiloSottile/age" = "1.4.0"
-apko = "1.5.8"
+apko = "1.5.15"
 # Searchable shell history database and interactive history UI.
-"aqua:atuinsh/atuin" = "18.26.0"
+"aqua:atuinsh/atuin" = "18.28.0"
 bat = "0.27.0"
 # Adds bat-powered commands such as batdiff, batgrep, and batman.
 # Keep pinned: upstream tags mix dotted and compact calendar versions.
 "aqua:eth-p/bat-extras" = "2024.08.24"
-"claude-code" = "2.1.339"
+"claude-code" = "2.1.346"
 # OpenAI Codex CLI. Keep the aqua backend: the unprefixed shorthand can resolve to npm.
-"aqua:openai/codex" = "0.174.0"
+"aqua:openai/codex" = "0.177.4"
 # Inspects and modifies container images and registries.
 crane = "0.22.1"
 # Syntax-highlighting pager for Git, diff, and grep output.
@@ -31,15 +31,15 @@ fastfetch = "2.72.0"
 # Fast, user-friendly replacement for find.
 fd = "10.5.2"
 fzf = "0.75.0"
-gh = "2.106.1"
+gh = "2.107.0"
 git-lfs = "3.8.1"
 # GitLab command-line client.
-glab = "1.135.0"
-go = "1.27.4"
+glab = "1.138.0"
+go = "1.27.5"
 # Aggregated runner for fast Go linters.
-golangci-lint = "2.15.0"
+golangci-lint = "2.16.0"
 # Team-oriented command-line password manager.
-gopass = "1.17.7"
+gopass = "1.17.8"
 # Command-line benchmarking tool.
 hyperfine = "2.0.0"
 "github:timonwong/jiro" = "0.15.1"
@@ -49,41 +49,41 @@ jq = "1.8.2"
 just = "1.59.0"
 # Plugin manager for kubectl.
 krew = "0.5.0"
-kubectl = "1.37.3"
+kubectl = "1.37.4"
 # Terminal UI for Git operations.
-lazygit = "0.67.0"
+lazygit = "0.68.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.120.0-nightly.7"
+"npm:lody" = "0.122.0-nightly.3"
 # Language Server Protocol implementation for Lua.
-lua-language-server = "3.19.2"
+lua-language-server = "3.19.4"
 # Builds APK packages from declarative YAML recipes.
 melange = "0.66.2"
-"aqua:neovim/neovim" = "0.12.7"
+"aqua:neovim/neovim" = "0.13.0"
 # nmem-cli's standalone wheel binary requires the pipx installer path.
-"pipx:nmem-cli" = { version = "0.10.129", uvx = false }
+"pipx:nmem-cli" = { version = "0.10.137", uvx = false }
 # Cloudflare Workers and Pages command-line tool.
-"npm:wrangler" = "4.171.1"
+"npm:wrangler" = "4.173.1"
 # High-performance JavaScript and TypeScript formatter from Oxc.
 "npm:oxfmt" = "0.82.0"
 # Pi is a minimal terminal coding harness.
-"npm:@earendil-works/pi-coding-agent" = "1.8.0"
-rclone = "1.76.0"
+"npm:@earendil-works/pi-coding-agent" = "1.10.0"
+rclone = "1.76.1"
 rg = "16.0.0"
 # Fast Lua linter.
 "aqua:Kampfkarren/selene" = "0.33.0"
 # Smart tmux session manager.
-"aqua:joshmedeski/sesh" = "2.35.0"
+"aqua:joshmedeski/sesh" = "2.37.0"
 # Static analyzer for shell scripts.
 shellcheck = "0.12.0"
 # Shell parser and formatter, provided as a fallback on non-Nix hosts.
 shfmt = "3.15.0"
 starship = "1.28.0"
 # Opinionated Lua code formatter.
-stylua = "2.6.0"
+stylua = "2.7.0"
 # Command-line client for interacting with Tekton Pipelines.
-"aqua:tektoncd/cli" = "0.47.1"
+"aqua:tektoncd/cli" = "0.47.2"
 # Command-line client for Tekton Pipelines as Code.
-"aqua:tektoncd/pipelines-as-code" = "0.54.1"
+"aqua:tektoncd/pipelines-as-code" = "0.55.0"
 # Rust implementation of the tldr command-line help client.
 tlrc = "1.13.1"
 tmux = "3.8"
@@ -95,7 +95,7 @@ tree-sitter = "0.27.2"
 "aqua:numtide/treefmt" = "2.6.0"
 # Fast terminal file manager with asynchronous I/O.
 yazi = "26.9.1"
-yq = "4.54.3"
+yq = "4.55.1"
 # Terminal workspace and multiplexer.
 zellij = "0.46.1"
 # Smarter cd command backed by a directory database.

@@ -3,11 +3,11 @@
 # ─────────────────────────────────────────────────────────────────────────────
 versions:
   # renovate: datasource=github-releases depName=DeterminateSystems/nix-installer
-  nixInstaller: v3.24.5
+  nixInstaller: v3.25.0
   # renovate: datasource=github-releases depName=DeterminateSystems/nix
   nixVersion: v2.36.0
   # renovate: datasource=github-release-attachments depName=jdx/mise
-  miseVersion: v2026.12.5
-  miseInstallerSha256: ea8c7ff9b4c75d23d8818d4ef53486f701d3a1b7cc11b0713c12bc1361602d55
+  miseVersion: v2026.12.7
+  miseInstallerSha256: 6bc3c4745b5adce4035ec6a83fc6c5406d0a434cdde4121ea3ce0c4dce3516c2
   # renovate: datasource=github-releases depName=nix-community/nix-index-database
   nixIndexDb: 2026-11-29-110327

@@ -44,6 +44,24 @@ group_index = next(
 if group_index is None:
     raise SystemExit("missing mise managed tools non-major group rule")
 
+tekton_index = next(
+    (
+        index
+        for index, rule in enumerate(rules)
+        if rule.get("matchManagers") == ["mise"]
+        and "aqua:tektoncd/cli" in rule.get("matchDepNames", [])
+    ),
+    None,
+)
+if tekton_index is None:
+    raise SystemExit("missing tektoncd/cli renovate rule")
+
+tekton_rule = rules[tekton_index]
+if tekton_rule.get("overrideDatasource") != "github-releases":
+    raise SystemExit(
+        "tektoncd/cli must use GitHub Releases so tag-only versions are ignored"
+    )
+
 jiro_index = next(
     (
         index

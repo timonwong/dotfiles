@@ -81,7 +81,7 @@ starship = "1.28.0"
 # Opinionated Lua code formatter.
 stylua = "2.7.0"
 # Command-line client for interacting with Tekton Pipelines.
-"aqua:tektoncd/cli" = "0.47.2"
+"aqua:tektoncd/cli" = "0.47.1"
 # Command-line client for Tekton Pipelines as Code.
 "aqua:tektoncd/pipelines-as-code" = "0.55.0"
 # Rust implementation of the tldr command-line help client.

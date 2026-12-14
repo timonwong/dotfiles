@@ -77,6 +77,12 @@
       "extractVersion": "^rust-v(?<version>.+)$"
     },
     {
+      "description": "tektoncd/cli leaves tag-only versions that mise cannot install",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["aqua:tektoncd/cli"],
+      "overrideDatasource": "github-releases"
+    },
+    {
       "description": "Follow the npm nightly dist-tag for lody",
       "matchManagers": ["mise"],
       "matchDatasources": ["npm"],

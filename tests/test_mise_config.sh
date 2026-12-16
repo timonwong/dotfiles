@@ -67,6 +67,18 @@ for rendered in "$ARTIFACT" "$LINUX_ARTIFACT"; do
     fi
 done
 
+# Provenance verification downloads every artifact for every locked platform, because
+# most releases publish no checksum file. Checksums still come from the release
+# metadata, so the lockfile keeps integrity without the downloads.
+for rendered in "$ARTIFACT" "$LINUX_ARTIFACT"; do
+    for disabled in github_attestations slsa aqua.cosign; do
+        grep -qxF "$disabled = false" "$rendered" || {
+            echo "managed mise config must disable $disabled to avoid lock-time downloads: $rendered" >&2
+            exit 1
+        }
+    done
+done
+
 grep -q 'config.local.toml' "$TEMPLATE" || {
     echo "managed mise config must point machine-local overlays at config.local.toml" >&2
     exit 1

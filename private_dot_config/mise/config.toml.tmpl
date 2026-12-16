@@ -34,6 +34,13 @@ lua = "5.4"
 [settings]
 lockfile = true
 locked_verify_provenance = false
+# Provenance verification downloads every artifact for every locked platform at
+# lock time, because most releases publish no checksum file. Checksums still come
+# from the release metadata, so integrity is unchanged; drop these lines to
+# re-enable signature proofs.
+github_attestations = false
+slsa = false
+aqua.cosign = false
 
 # Keep auto_install enabled for normal mise workflow.
 # Process storms were caused by shell PATH/init ordering, not this flag.

@@ -17,6 +17,10 @@ indent_size = 2
 indent_style = space
 indent_size = 4
 
+[private_dot_config/gh/private_config.yml]
+indent_style = space
+indent_size = 4
+
 [*.{sh,bash,zsh},*.{sh,bash,zsh}.tmpl]
 indent_style = space
 indent_size = 4

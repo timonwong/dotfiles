@@ -4,14 +4,14 @@
 [tools]
 # File encryption tool built around simple, explicit age keys.
 "aqua:FiloSottile/age" = "1.4.0"
-apko = "1.5.24"
+apko = "1.5.26"
 # Searchable shell history database and interactive history UI.
 "aqua:atuinsh/atuin" = "18.29.0"
 bat = "0.27.0"
 # Adds bat-powered commands such as batdiff, batgrep, and batman.
 # Keep pinned: upstream tags mix dotted and compact calendar versions.
 "aqua:eth-p/bat-extras" = "2024.08.24"
-"claude-code" = "2.1.357"
+"claude-code" = "2.1.358"
 # OpenAI Codex CLI. Keep the aqua backend: the unprefixed shorthand can resolve to npm.
 "aqua:openai/codex" = "0.180.0"
 # Inspects and modifies container images and registries.
@@ -39,7 +39,7 @@ go = "1.27.5"
 # Aggregated runner for fast Go linters.
 golangci-lint = "2.16.0"
 # Team-oriented command-line password manager.
-gopass = "1.18.2"
+gopass = "1.18.3"
 # Command-line benchmarking tool.
 hyperfine = "2.0.0"
 "github:timonwong/jiro" = "0.15.1"
@@ -53,7 +53,7 @@ kubectl = "1.38.0"
 # Terminal UI for Git operations.
 lazygit = "0.68.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.125.0-nightly.4"
+"npm:lody" = "0.125.0-nightly.7"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.4"
 # Builds APK packages from declarative YAML recipes.
@@ -97,6 +97,6 @@ tree-sitter = "0.27.3"
 yazi = "26.9.1"
 yq = "4.55.1"
 # Terminal workspace and multiplexer.
-zellij = "0.46.1"
+zellij = "0.46.2"
 # Smarter cd command backed by a directory database.
 zoxide = "0.11.0"

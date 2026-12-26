@@ -30,7 +30,7 @@ dust = "1.2.8"
 fastfetch = "2.73.1"
 # Fast, user-friendly replacement for find.
 fd = "10.5.2"
-fzf = "0.76.0"
+fzf = "0.77.0"
 gh = "2.108.0"
 git-lfs = "3.8.1"
 # GitLab command-line client.

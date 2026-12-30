@@ -4,7 +4,7 @@
 [tools]
 # File encryption tool built around simple, explicit age keys.
 "aqua:FiloSottile/age" = "1.4.0"
-apko = "1.5.26"
+apko = "1.5.28"
 # Searchable shell history database and interactive history UI.
 "aqua:atuinsh/atuin" = "18.29.0"
 bat = "0.27.0"
@@ -17,7 +17,7 @@ bat = "0.27.0"
 # Inspects and modifies container images and registries.
 crane = "0.22.1"
 # Syntax-highlighting pager for Git, diff, and grep output.
-delta = "0.25.0"
+delta = "0.26.1"
 # Syntax-aware structural diff tool.
 # Keep pinned: 0.71.0 ships without Apple Darwin archives.
 difftastic = "0.70.0"
@@ -53,7 +53,7 @@ kubectl = "1.38.0"
 # Terminal UI for Git operations.
 lazygit = "0.69.0"
 # Lody Agent CLI tool for managing remote command execution.
-"npm:lody" = "0.126.0-nightly.1"
+"npm:lody" = "0.127.0-nightly.0"
 # Language Server Protocol implementation for Lua.
 lua-language-server = "3.19.4"
 # Builds APK packages from declarative YAML recipes.
@@ -64,7 +64,7 @@ melange = "0.67.0"
 # Cloudflare Workers and Pages command-line tool.
 "npm:wrangler" = "4.177.0"
 # High-performance JavaScript and TypeScript formatter from Oxc.
-"npm:oxfmt" = "0.84.0"
+"npm:oxfmt" = "0.85.0"
 # Pi is a minimal terminal coding harness.
 "npm:@earendil-works/pi-coding-agent" = "1.12.0"
 rclone = "1.76.1"
